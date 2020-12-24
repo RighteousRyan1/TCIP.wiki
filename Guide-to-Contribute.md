@@ -16,5 +16,23 @@ The 3 of these ideas must be present to be considered.
 
 ## The Steps
 
-Lay out a plan. Everything goes well when you have a well laid out plan. 
-This is an example of one of the first made items for this mod, created by Ryan. (![Link](https://gyazo.com/ea36a953792601410739b60720032082))
+- Lay out a plan. 
+Everything goes well when you have a well laid out plan. 
+If you can, look at other things or get inspiration from other works. Everything can be made into something new.
+
+- Test your plan.
+Nothing will go right if you don't do some testing first.
+_Does it look unique? Does it look presentable? Would it intrigue someone?_
+Ask some of these questions to yourself.
+
+- And finally, **is it well made**?
+This is an example of one of the first made items for this mod, created by Ryan. ([Video](https://gyazo.com/ea36a953792601410739b60720032082))
+
+This more or less demonstrates something a little more unique, such as the idea of a sword crashing down into the ground to create a huge bout of lightning.
+
+Just keep looking at it and find ways to improve it.
+
+### Wrapping up
+
+...And you are done! Just go to the TCIP Discord and DM one of the Major Contributors (Maintainers)
+In case you need the link, click [here](https://discord.gg/EPrKVW9hRP).
